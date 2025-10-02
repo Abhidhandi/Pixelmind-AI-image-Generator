@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixelMind - AI Image Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="logo-container">
+            <div class="logo">🎨</div>
+            <h1>PixelMind</h1>
+        </div>
+        
+        <p class="subtitle">Type a description and let AI create the image.</p>
+        
+        <div class="input-container">
+            <input 
+                type="text" 
+                id="promptInput" 
+                placeholder="e.g. a cat flying in space"
+                maxlength="500"
+            >
+        </div>
+        
+        <button class="generate-btn" id="generateBtn">
+            <span class="btn-text">Generate Image</span>
+            <span class="btn-loading" style="display: none;">
+                <span class="spinner"></span> Generating...
+            </span>
+        </button>
+        
+        <div class="result-container" id="resultContainer">
+            <div class="image-wrapper">
+                <div class="image-placeholder" id="imagePlaceholder">
+                    <div class="pixel-effect"></div>
+                    <div class="loading-indicator">
+                        <div class="loading-spinner"></div>
+                        <p>Creating your masterpiece...</p>
+                    </div>
+                </div>
+                <img id="generatedImage" class="generated-image" style="display: none;" alt="Generated image">
+            </div>
+            
+            <div class="prompt-display" id="promptDisplay"></div>
+            
+            <div class="action-buttons" id="actionButtons" style="display: none;">
+                <button class="action-btn download-btn" id="downloadBtn">
+                    <span>📥</span> Download
+                </button>
+                <button class="action-btn new-btn" id="newBtn">
+                    <span>✨</span> Generate New
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
